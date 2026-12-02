@@ -1,0 +1,12 @@
+{
+  "name": "breevy",
+  "description": "Free SEO skills from Breevy, for agencies and freelancers.",
+  "owner": { "name": "Breevy", "url": "https://www.breevy.ai" },
+  "plugins": [
+    {
+      "name": "seo-skills",
+      "source": "./",
+      "description": "Ten free SEO skills for agencies and freelancers: review a site, shortlist keywords, brief a page, reply to reviews, explain a traffic drop and write the client report."
+    }
+  ]
+}

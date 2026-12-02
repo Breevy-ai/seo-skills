@@ -1,0 +1,10 @@
+{
+  "name": "seo-skills",
+  "version": "1.0.0",
+  "description": "Ten free SEO skills for agencies and freelancers: review a site, shortlist keywords, brief a page, reply to reviews, explain a traffic drop and write the client report.",
+  "author": { "name": "Breevy", "url": "https://www.breevy.ai" },
+  "homepage": "https://www.breevy.ai",
+  "repository": "https://github.com/Breevy-ai/seo-skills",
+  "license": "MIT",
+  "keywords": ["seo", "marketing", "agency", "local-seo", "keyword-research", "ai-search"]
+}
